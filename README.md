@@ -1,5 +1,4 @@
-# P-029 小店庫存及補貨追蹤表 — 免費刪減試用版（GitHub）
-# Small Shop Inventory & Reorder Tracker v1.0 (Free Trial)
+# Bilingual Small Shop Inventory & Reorder Tracker — Excel & Google Sheets Template | 雙語小店庫存及補貨追蹤表範本（免費試用版 P-029）
 
 > **繁體中文 ＋ English 雙語 Excel / Google Sheets 庫存表模板｜補貨提醒｜Inventory Spreadsheet Template**  
 > Created by **The tool** (`P-029` · `v1.0`)
